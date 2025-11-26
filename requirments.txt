@@ -1,3 +1,12 @@
 streamlit
 pandas
 plotly
+numpy
+polars
+geopandas
+pydeck
+dash
+dash-bootstrap-components
+dash-deck
+plotly
+
